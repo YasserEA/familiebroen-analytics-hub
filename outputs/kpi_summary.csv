@@ -1,0 +1,4 @@
+Indicator,Numerator,Denominator,Result_Pct,Target_Pct,Status,Attrition_Count,Attrition_Rate_Pct,P_Value
+Student Outcome Improvement,139,144,96.5,60.0,Achieved,23,13.8,0.0
+Parent Outcome Improvement,112,115,97.4,70.0,Achieved,30,20.7,0.0
+Adult 6-Month Work/Education Transition,41,128,32.0,30.0,Achieved,0,0.0,

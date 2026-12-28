@@ -1,0 +1,6 @@
+Variable,Odds_Ratio,CI_Lower_95,CI_Upper_95,P_Value
+Intercept,0.16,0.018,1.409,0.0988
+attendance_rate,7.348,0.877,61.553,0.0659
+competence_gap_score,0.673,0.482,0.94,0.0202
+high_norwegian,1.976,0.898,4.35,0.0907
+age,1.018,0.986,1.052,0.2708
